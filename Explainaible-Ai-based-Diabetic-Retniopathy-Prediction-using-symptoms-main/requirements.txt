@@ -1,0 +1,11 @@
+# Core dependencies for Diabetic Retinopathy Prediction with Explainable AI
+numpy
+pandas
+torch
+torchvision
+scikit-learn
+matplotlib
+seaborn
+streamlit
+shap
+lime
